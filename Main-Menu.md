@@ -1,4 +1,5 @@
-### **In this page I am going to explain what every option in the main menu does!**
+### Introduction
+**In this page I am going to explain what every option in the main menu does!**
 
 ![Picture of the script](https://user-images.githubusercontent.com/53872050/192112872-9e007b9e-8cf9-4a9c-bf88-50ebd50797bc.PNG)
 
