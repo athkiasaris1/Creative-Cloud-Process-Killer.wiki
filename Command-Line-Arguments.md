@@ -1,4 +1,4 @@
-_Note: this feature is available only available on version **1.3 and newer**_
+_Note: this feature is available only on version **1.3 and newer**_
 ### What are command line arguments?
 
 They are extra information for the script to use.
